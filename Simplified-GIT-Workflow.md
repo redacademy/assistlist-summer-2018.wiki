@@ -1,6 +1,3 @@
-Welcome to the quupe-spring-2018 wiki!
-
-
 ## Simplified GIT Workflow
 
 #### Starting a New Feature
@@ -49,11 +46,12 @@ To update your pull request with changes, simply continue making commits in your
 
 *If there are conflicts with develop use the following command*
 - ```git checkout . && git reset --hard origin/develop```
+*If not continue to the next step*
 
 3. ```git checkout feature-my-new-feature```
 4. ```git rebase develop```
-     - Solve any conflicts, then ```git rebase --continue``` until done.
-5. ```git push origin feature-my-new-feature```
+     - Solve any conflicts and ```git add -A```, then ```git rebase --continue``` until done.
+5. ```git push origin feature-my-new-feature``` (If you're unable to push, try ```git push -f origin feature-my-new-feature``` to force)
 
 
 
